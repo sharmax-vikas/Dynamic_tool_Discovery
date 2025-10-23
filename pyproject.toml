@@ -1,0 +1,17 @@
+[project]
+name = "dynamic-tool-discovery"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "langchain>=1.0.2",
+    "langchain-google-genai>=3.0.0",
+    "langgraph>=1.0.1",
+    "pydantic>=2.12.3",
+    "python-dotenv>=1.1.1",
+    "pyyaml>=6.0.3",
+    "requests>=2.32.5",
+    "streamlit>=1.50.0",
+]
